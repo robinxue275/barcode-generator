@@ -1,0 +1,4 @@
+python-barcode
+qrcode[pil]
+Pillow
+pyinstaller
